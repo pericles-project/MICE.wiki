@@ -1,7 +1,9 @@
 ## What does it do?
+
 MICE is a component responsible for visualizing the impact of change applied to an entity (model, resource, policy) and for requesting the user to accept or reject the change (it does not perform the change per se).
 
 ## What requirements does it fulfill?
+
 Users need to be able to evaluate and understand in a user-friendly interface, how a potential change to an entity will impact the overall ecosystem.
 Users need to be able to decide if they accept or reject the change.
 
