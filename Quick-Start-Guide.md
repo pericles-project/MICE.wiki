@@ -32,7 +32,8 @@ gulp
 
 ## Exploring the Graphical User Interface
 
-MICE's UI is presented in the following screenshot:
+The MICE UI is presented in the following screenshot:
+
 ![MICE UI](https://github.com/pericles-project/MICE/blob/master/public/images/mice_UI.png)
 
 1. Info box showing whether the given change is expected to have an impact on the ecosystem or not.
