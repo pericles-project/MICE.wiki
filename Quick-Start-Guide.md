@@ -30,7 +30,7 @@ Run gulp to execute automated tasks
 gulp
 ```
 
-## Exploring the Graphical User Interface
+## Exploring the User Interface
 
 The MICE UI is presented in the following screenshot:
 
