@@ -19,9 +19,26 @@ Add virtual host on your web server, e.g. for Apache:
 ```
 
 Install composer packages
-
-    composer install
+```
+composer install
+```
 
 ## Build & development
 
-Use `gulp` command to run automated tasks
+Run gulp to execute automated tasks
+```
+gulp
+```
+
+## Exploring the Graphical User Interface
+
+MICE's UI is presented in the following screenshot:
+![MICE UI](https://github.com/pericles-project/MICE/blob/master/public/images/mice_UI.png)
+
+1. Info box showing whether the given change is expected to have an impact on the ecosystem or not.
+2. The "Change description" panel presents a list of operations that the given change needs to perform.
+3. The "Dependency graph" panel presents a graph visualization of the changed resource and it's related entities, showing which of them may be impacted by the change and which not.
+4. The "Legend" panel provides explanations regarding the entities that appear on the graph.
+5. The "View graph" button allows the user to view the dependency graph for any of the operations listed in the "Change description" area.
+6. Buttons to expand all / collapse all nodes appearing on the graph.
+7. Buttons to accept or reject the change.
