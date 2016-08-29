@@ -1,5 +1,3 @@
-# Technical details
-
 ## What does it do?
 MICE is a component responsible for visualizing the impact of change applied to an entity (model, resource, policy) and for requesting the user to accept or reject the change (it does not perform the change per se).
 
