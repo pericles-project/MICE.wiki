@@ -104,7 +104,7 @@ Clicking on a resource on the graph expands the next level of the graph to show 
 
 The impact is shown using a different color on the graph (red is used for impacted resources and green for not impacted ones).
 
-## Deciding what to do next
+## Accept / Reject change
 
 Based on the impact shown on MICE, the user may decide on how to proceed by clicking on the Accept / Reject change buttons. 
 
