@@ -76,8 +76,8 @@ The MICE UI is presented in the following screenshot:
 
 1. Info box showing whether the given change is expected to have an impact on the ecosystem or not.
 2. The "Change description" panel presents a list of operations that the given change needs to perform.
-3. The "Dependency graph" panel presents a graph visualization of the changed resource and it's related entities, showing which of them may be impacted by the change and which not.
-4. The "Legend" panel provides explanations regarding the entities that appear on the graph.
+3. The "Dependency graph" panel presents a graph visualization of the changed resource and the resources related to it, showing which of them may be impacted by the change and which not.
+4. The "Legend" panel provides explanations regarding the resources that appear on the graph.
 5. The "View graph" button allows the user to view the dependency graph for any of the operations listed in the "Change description" area.
 6. Buttons to expand/collapse all nodes appearing on the graph.
 7. Buttons to accept or reject the change.
