@@ -30,6 +30,40 @@ Run gulp to execute automated tasks
 gulp
 ```
 
+## Communication request & response
+
+MICE can be called via a POST request, including the following parameters in the request payload:
+
+* uuid: a unique identifier
+* repository_name: the name of the repository in the ERMR
+* change: description of the change using lrm:deltas
+* callback_url: callback url to send the user's decision on whether to accept or reject the change
+
+Example:
+POST /
+```
+{
+  "uuid": "8c6df210-183a-11e6-b6ba-3e1d05defe78",
+  "repository_name: "TestDVA",
+  "change": "
+<https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#digital_video_1> <http://xrce.xerox.com/LRM#changedBy> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#delta_1> .
+<https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#delta_1> <http://xrce.xerox.com/LRM#deletion> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#deletion_statement_1> .
+<https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#deletion_statement_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#hasAspectRatio> .
+<https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#deletion_statement_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#aspect_ratio_1> .
+<https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#delta_1> <http://xrce.xerox.com/LRM#insertion> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#insertion_statement_1> .
+<https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#insertion_statement_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#hasAspectRatio> .
+<https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#insertion_statement_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#aspect_ratio_2> .
+",
+"callback_url": "http://www.example.com/xxx"
+}
+```
+
+MICE can send the user's decision via a GET request, including the following parameters:
+
+* uuid: MICE returns back the uuid that was sent in the initial request
+* accept: The user’s response on whether to accept or reject the change (possible values: 0 or 1)
+
+
 ## Exploring the User Interface
 
 The MICE UI is presented in the following screenshot:
@@ -41,5 +75,5 @@ The MICE UI is presented in the following screenshot:
 3. The "Dependency graph" panel presents a graph visualization of the changed resource and it's related entities, showing which of them may be impacted by the change and which not.
 4. The "Legend" panel provides explanations regarding the entities that appear on the graph.
 5. The "View graph" button allows the user to view the dependency graph for any of the operations listed in the "Change description" area.
-6. Buttons to expand all / collapse all nodes appearing on the graph.
+6. Buttons to expand all and collapse all nodes appearing on the graph.
 7. Buttons to accept or reject the change.
