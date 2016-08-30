@@ -84,7 +84,9 @@ The MICE UI is presented in the following screenshot:
 
 ## Viewing the change description
 
-A change to a resource may require a number of operations to be performed. For example, a change to the aspect ratio of a digital video artwork from "4:3" to "5:4" actually requires two change operations: deletion of the value "4:3" and insertion of the value "5:4". The "Change Description" panel shows the list of operations that need to be performed and allows the user to view the impact after each operation is run. 
+A change to a resource may require a number of operations to be performed. For example, a change to the aspect ratio of a digital video artwork from "4:3" to "5:4" actually requires two change operations: deletion of the value "4:3" and insertion of the value "5:4". 
+
+The "Change Description" panel shows the list of operations that need to be performed and allows the user to view the impact after each operation is run using the "View graph" button. 
 
 ## Understanding the Dependency Graph
 
@@ -101,6 +103,10 @@ Two particular types of dependencies are distinguished:
 Clicking on a resource on the graph expands the next level of the graph to show the selected resource's dependencies. 
 
 The impact is shown using a different color on the graph (red is used for impacted resources and green for not impacted ones).
+
+## Deciding what to do next
+
+Based on the impact shown on MICE may decide on how to proceed by clicking on the Accept / Reject change buttons. One important thing to note here is that MICE does not make actual changes to resources per se, but rather allows the user to view and decide what to do next based on the impact results. 
 
 
 
