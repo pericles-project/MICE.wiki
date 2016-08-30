@@ -32,7 +32,7 @@ gulp
 
 ## Communication request & response
 
-MICE can be called via a POST request, including the following parameters in the request payload:
+MICE can be called via a POST request including the following parameters in the request payload:
 
 * uuid: a unique identifier
 * repository_name: the name of the repository in the ERMR
@@ -59,7 +59,7 @@ POST /
 }
 ```
 
-MICE can send the user's decision via a GET request, including the following parameters:
+MICE can send back the user's decision via a GET request including the following parameters:
 
 * uuid: MICE returns back the uuid that was sent in the initial request
 * accept: The user’s response on whether to accept or reject the change (possible values: 0 or 1)
