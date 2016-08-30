@@ -106,7 +106,9 @@ The impact is shown using a different color on the graph (red is used for impact
 
 ## Deciding what to do next
 
-Based on the impact shown on MICE may decide on how to proceed by clicking on the Accept / Reject change buttons. One important thing to note here is that MICE does not make actual changes to resources per se, but rather allows the user to view and decide what to do next based on the impact results. 
+Based on the impact shown on MICE, the user may decide on how to proceed by clicking on the Accept / Reject change buttons. 
+
+**_One important thing to note here is that MICE does not make actual changes to resources per se, but rather allows the user to view and decide what to do next based on the impact results. _**
 
 
 
