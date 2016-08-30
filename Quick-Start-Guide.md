@@ -91,12 +91,12 @@ A change to a resource may require a number of operations to be performed. For e
 The Dependency Graph shows the connections between the changed resource and other resources in the ecosystem and the potential impact that the change may have on them. 
 
 The graph includes two main types of nodes: 
-* Resources (e.g. a digital video artwork) and
-* Dependencies, which indicate the requirements for some conditions, in order for a resource to fulfil its purpose or to function adequately and consistently (e.g. a digital video artwork may have a dependency on specific software in order to run). Dependencies usually connect one or several resources (designated by the lrm:from property) to one or several other resources (designated by the lrm:to property)
+* **Resources **(e.g. a digital video artwork) and
+* **Dependencies**, which indicate the requirements for some conditions, in order for a resource to fulfil its purpose or to function adequately and consistently (e.g. a digital video artwork may have a dependency on specific software in order to run). Dependencies usually connect one or several resources (designated by the lrm:from property) to one or several other resources (designated by the lrm:to property)
 
 Two particular types of dependencies are distinguished:
-* Conjunctive dependencies: all source (lrm:from) resources are required together and simultaneously to evaluate the impact of a change on the target resource(s) (lrm:to). It means that if one or several of the sources has changed (and satisfies the precondition), then the target resources must change accordingly.
-* Disjunctive dependencies: the target resource(s) (lrm:to) just depends on one of the source resources (lrm:to). It means that if there is one input resource that did not change, then the target resource(s) do not need to change.
+* **Conjunctive **dependencies: all source (lrm:from) resources are required together and simultaneously to evaluate the impact of a change on the target resource(s) (lrm:to). It means that if one or several of the sources has changed (and satisfies the precondition), then the target resources must change accordingly.
+* **Disjunctive **dependencies: the target resource(s) (lrm:to) just depends on one of the source resources (lrm:to). It means that if there is one input resource that did not change, then the target resource(s) do not need to change.
 
 Clicking on a resource on the graph expands the next level of the graph to show the selected resource's dependencies. 
 
