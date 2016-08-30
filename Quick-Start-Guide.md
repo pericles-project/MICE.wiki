@@ -62,7 +62,7 @@ POST /
 MICE can send back the user's decision via a GET request including the following parameters:
 
 * uuid: the uuid that was sent in the initial request
-* accept: The user’s response on whether to accept or reject the change (possible values: 0 or 1)
+* accept: the user’s response on whether to accept or reject the change (0 or 1)
 
 Example:
 
