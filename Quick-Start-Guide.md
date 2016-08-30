@@ -40,6 +40,7 @@ MICE can be called via a POST request, including the following parameters in the
 * callback_url: callback url to send the user's decision on whether to accept or reject the change
 
 Example:
+
 POST /
 ```
 {
@@ -63,6 +64,9 @@ MICE can send the user's decision via a GET request, including the following par
 * uuid: MICE returns back the uuid that was sent in the initial request
 * accept: The user’s response on whether to accept or reject the change (possible values: 0 or 1)
 
+Example:
+
+GET http://www.example.com/xxx?uuid=8c6df210-183a-11e6-b6ba-3e1d05defe78&accept=1
 
 ## Exploring the User Interface
 
