@@ -34,8 +34,8 @@ gulp
 
 MICE can be called via a POST request including the following parameters in the request payload:
 
-* repository_name: Required. Name of the repository in the ERMR.
-* change: Required. Description of the change using lrm:deltas (more information on deltas [here](http://pericles-project.eu/uploads/files/PERICLES_WP3_D3-3_Semantics_for_change_management_V1_1.pdf)).
+* ERMR_repository: Required. Name of the repository in the ERMR.
+* delta_stream: Required. Description of the change using lrm:deltas (more information on deltas [here](http://pericles-project.eu/uploads/files/PERICLES_WP3_D3-3_Semantics_for_change_management_V1_1.pdf)).
 * callback_url: Optional. Callback URL to send the user's decision on whether to accept or reject the change.
 
 Example:
@@ -78,7 +78,7 @@ The MICE UI is presented in the following screenshot:
 4. The "Legend" panel provides explanations regarding the resources that appear on the graph.
 5. The "View graph" button allows the user to view the dependency graph for any of the operations listed in the "Change description" area.
 6. Buttons to expand/collapse all nodes appearing on the graph.
-7. Buttons to accept or reject the change.
+7. Buttons to accept/save or reject the change.
 
 ## Viewing the change description
 
@@ -105,8 +105,6 @@ The impact is shown using a different color on the graph (red is used for impact
 ## Accepting / Rejecting the change
 
 Based on the impact shown on MICE, the user may decide on how to proceed by clicking on the Accept / Reject change buttons. 
-
-**_One important thing to note here is that MICE does not make actual changes to resources per se, but rather allows the user to view and decide what to do next based on the impact results._**
 
 
 
