@@ -43,8 +43,8 @@ Example:
 POST /
 ```
 {
-  "repository_name: "TestDVA",
-  "change": "
+  "ERMR_repository: "TestDVA",
+  "delta_stream": "
 <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#digital_video_1> <http://xrce.xerox.com/LRM#changedBy> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#delta_1> .
 <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#delta_1> <http://xrce.xerox.com/LRM#deletion> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#deletion_statement_1> .
 <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#deletion_statement_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#hasAspectRatio> .
@@ -59,12 +59,12 @@ POST /
 
 MICE can send back the user's decision via a GET request including the following parameters:
 
-* uuid: the uuid that was sent in the initial request
-* accept: the user’s response on whether to accept or reject the change (0 or 1)
+* action: The user’s response on whether to accept and save the change to the ERMR or to reject it (possible values: accept or reject)
+* success: In case the user has accepted the change, MICE also returns whether the change has been successfully saved to the ERMR or not (possible values: 0 or 1)
 
 Example:
 
-GET http://www.example.com/xxx?uuid=8c6df210-183a-11e6-b6ba-3e1d05defe78&accept=1
+GET http://www.example.com/xxx?action=accept&success=1
 
 ## Exploring the User Interface
 
