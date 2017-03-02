@@ -34,17 +34,15 @@ gulp
 
 MICE can be called via a POST request including the following parameters in the request payload:
 
-* uuid: a unique identifier
-* repository_name: the name of the repository in the ERMR
-* change: description of the change using lrm:deltas (more information on deltas [here](http://pericles-project.eu/uploads/files/PERICLES_WP3_D3-3_Semantics_for_change_management_V1_1.pdf))
-* callback_url: callback url to send the user's decision on whether to accept or reject the change
+* repository_name: Required. Name of the repository in the ERMR.
+* change: Required. Description of the change using lrm:deltas (more information on deltas [here](http://pericles-project.eu/uploads/files/PERICLES_WP3_D3-3_Semantics_for_change_management_V1_1.pdf)).
+* callback_url: Optional. Callback URL to send the user's decision on whether to accept or reject the change.
 
 Example:
 
 POST /
 ```
 {
-  "uuid": "8c6df210-183a-11e6-b6ba-3e1d05defe78",
   "repository_name: "TestDVA",
   "change": "
 <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#digital_video_1> <http://xrce.xerox.com/LRM#changedBy> <https://dl.dropboxusercontent.com/u/27469926/dva_t.owl#delta_1> .
